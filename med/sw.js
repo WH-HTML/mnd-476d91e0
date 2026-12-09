@@ -1,4 +1,4 @@
-const P='med-';const C=P+'77a93e34ba';const FILES=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./app.77a93e34ba.enc'];
+const P='med-';const C=P+'101305b7c4';const FILES=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./app.101305b7c4.enc'];
 const SC=new URL(self.registration.scope).pathname;
 const mine=u=>u.origin===location.origin&&u.pathname.startsWith(SC)&&!u.pathname.slice(SC.length).includes('/');
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
