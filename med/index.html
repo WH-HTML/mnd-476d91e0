@@ -27,7 +27,7 @@
 <div id="lkw" style="position:fixed;inset:0;background:#2e7d52"></div>
 <script>
 (async()=>{
-const F='app.99bfde12f1.enc',IT=300000,K='med-key',lk=document.getElementById('lk'),err=document.getElementById('lke'),w=document.getElementById('lkw');
+const F='app.457eaaad46.enc',IT=300000,K='med-key',lk=document.getElementById('lk'),err=document.getElementById('lke'),w=document.getElementById('lkw');
 let buf;
 async function data(){if(!buf){const r=await fetch(F);if(!r.ok)throw new Error('net');buf=new Uint8Array(await r.arrayBuffer())}return buf}
 async function open(raw){
