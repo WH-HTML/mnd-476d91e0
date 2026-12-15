@@ -331,6 +331,8 @@ body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-ri
 .lcl{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;padding:4px 20px 16px}
 .lcl label{display:flex;gap:8px;align-items:center;padding:6px 0;font-size:14.5px}
 .lcl input{width:18px;height:18px;accent-color:var(--red)}
+.st{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.03em;padding:2px 8px;border-radius:8px;margin-right:4px;vertical-align:1px;color:#fff!important;opacity:1!important}
+.st.ok{background:#2f7d4a}.st.wait{background:#c98a12}.st.no{background:#b5342f}.st.free{background:#7a7866}
 </style>
 </head>
 <body>
@@ -345,7 +347,7 @@ body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-ri
 <div id="lkw" style="position:fixed;inset:0;background:#3f4428"></div>
 <script>
 (async()=>{
-const F='app.fafd2ca0d6.enc',IT=300000,K='mnd-key',lk=document.getElementById('lk'),err=document.getElementById('lke'),w=document.getElementById('lkw');
+const F='app.99edf677c5.enc',IT=300000,K='mnd-key',lk=document.getElementById('lk'),err=document.getElementById('lke'),w=document.getElementById('lkw');
 let buf;
 async function data(){if(!buf){const r=await fetch(F);if(!r.ok)throw new Error('net');buf=new Uint8Array(await r.arrayBuffer())}return buf}
 async function open(raw){
